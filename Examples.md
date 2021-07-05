@@ -19,6 +19,7 @@ If you want the player to get ported regardless if he has the special quest (whi
 
     hidden_door: "action right OAK_DOOR loc:150;96;30;world range:5 events:sendto_dungeon global persistent"
 
+**Hint:** To avoid that the player can use the normal BungeeCord "/send" command on his client breaking the storyline, you shoud remove the default permissions in the BungeeCord _config.yml_
 
 # LibSequence
 In our next example we have a sequence running (a sequence is an ordered list of actions with predefined waits between each step), and as before the player shold be sent to the "dungeon" server. 
