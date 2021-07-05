@@ -1,13 +1,22 @@
 This plugin has a simple API. The API can be used to call quickbungee from other plugins.
 
-Get the API object with _`QuickBungeeAPI quickBungeeAPI = QuickBaungeeProvider.getAPI();`_
+Before you can use the QuickBungeeAPI, you must fetch the QuickBungeeAPI-Object first.
+
+    QuickBungeeAPI quickBungeeAPI = QuickBaungeeProvider.getAPI();
 
 
-boolean performBlessing(World)
-Executes the blessing, the same as calling the "/alveran" command. (return: true=OK, false=ERROR)
+### getServerName
+    public String getServerName()
+Get the name of the server you are currently on. If the string is empty, the automatic refresh has not fetched the servername from BungeeCord, so you can request a manual refresh using the "requestRefresh" function.
 
-boolean unblessPlayer(Player, Boolean supressWarnings)
-Removes the blessing from the given player. (return: true=OK, false=ERROR)
+### getServerList
+    public List<String> getServerList()
+Get the list of all servers configured on the BungeeCord server. If the list is empty, the automatic refresh has not fetched the serverlist from BungeeCord, so you can request a manual refresh using the "requestRefresh" function.
 
-boolean isPlayerBlessed(Player)
-return: true = Player has blessing (is groupmember), false = has not
+### requestConnect
+    public boolean requestConnect(Player player, String serverName)
+Send the player to the given server. If the result ist false, one of the prevalidation checks has failed (unknown serverName, or the target server is the same as the player is currently on), otherwise it is true. A true does not realy mean that the player was ported, it does only indicate that the command was successfully sent to the BungeeCord server.
+
+### requestRefresh
+    public void requestRefresh(Player player)
+Try to refresh the local cache (servername and serverlist) by querying the BungeeCord server.
