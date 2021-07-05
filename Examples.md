@@ -21,7 +21,7 @@ If you want the player to get ported regardless if he has the special quest (whi
 
 
 # LibSequence
-In our next example we have a sequence running (a sequence is an ordered list of actions with predefined waits between each step), and as before the palyer shold be sent to the "dungeon" server. 
+In our next example we have a sequence running (a sequence is an ordered list of actions with predefined waits between each step), and as before the player shold be sent to the "dungeon" server. 
 
 
     to_dungeon:
