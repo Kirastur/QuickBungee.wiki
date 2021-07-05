@@ -3,3 +3,4 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+* [[Business Logic]]
