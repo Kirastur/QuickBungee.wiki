@@ -1,0 +1,1 @@
+This plugin is installed on a Spigot/Paper minecraft-server, but it communicates with BungeeCord. You had to set up a BungeeeCord server as well and set the _settings_ "bungeecord" to "true" in the _spigog.yml_ configutation file.
