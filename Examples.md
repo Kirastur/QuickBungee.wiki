@@ -20,6 +20,25 @@ If you want the player to get ported regardless if he has the special quest (whi
     hidden_door: "action right OAK_DOOR loc:150;96;30;world range:5 events:sendto_dungeon global persistent"
 
 
+# LibSequence
+In our next example we have a sequence running (a sequence is an ordered list of actions with predefined waits between each step), and as before the palyer shold be sent to the "dungeon" server. 
+
+
+    to_dungeon:
+        1:
+            action: notify
+            message: You will now be ported to the dungeon
+            include_initiator: true
+        2:
+            action: command
+            command: "quickbungee send %name% dungeon"
+            sender: console
+
+Please remember to use the placeholder _%name%_ here, because we need the real name of the palyer, not his displayname.
+
+It is important that the player who should get ported must be the initiator of the sequence, for example if he executes the command to start the sequence, or a chain resolver rule gets applied (Player => Button => Command Block => `/sequence` command).
+
+
 
 
 
