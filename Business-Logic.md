@@ -8,4 +8,4 @@ Since there must be at least on player logged in into the minecraft server to qu
 
 The plugin do not care about different BungeeCords, so if you are using more BungeeCords (e.g. for load balancing), all of them must have the same serverlist.
 
-If no BungeeCord is avail, the plugin tries 15 times (15 seconds) to get the servername and server list.
+If no BungeeCord is avail, the plugin tries 15 times (15 seconds) to get the servername and serverlist.
