@@ -6,4 +6,6 @@ So we decided to setup a local cache of the BungeeCord serverlist. The answers f
 
 Since there must be at least on player logged in into the minecraft server to query BungeeCord, the plugin listens to the PlayerJoinEvent and trigger a refresh if a player joins and the cache is still empty. To avoid the gap between the PlayerJoinEvent and the connection established, the refresh request is retarded.
 
-The plugin do not care about different BungeeCords, so if you are using more BungeeCords (e.g. for load balancing), all of them must have the same serverlist. 
+The plugin do not care about different BungeeCords, so if you are using more BungeeCords (e.g. for load balancing), all of them must have the same serverlist.
+
+If no BungeeCord is avail, the plugin tries 15 times (15 seconds) to get the servername and server list.
